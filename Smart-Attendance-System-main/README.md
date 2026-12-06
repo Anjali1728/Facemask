@@ -213,6 +213,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ## 📞 Contact
 
-**Shaurya Tiwari** — [@dr5t](https://github.com/dr5t)
+**Ankit Verma** — [@dr5t](https://github.com/drake-verma)
+**Anjali** — [@dr5t](https://github.com/Anjali1728)
 
-Project Link: [https://github.com/dr5t/attendance](https://github.com/dr5t/attendance)
+
